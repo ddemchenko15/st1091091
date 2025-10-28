@@ -16,4 +16,5 @@ AddCustomer "", "Julia", "Roberts", "1100 Sunset blvd", "Edson", "Alberta", "T7L
 AddCustomer "4567880", "", "Roberts", "1100 Sunset blvd", "Edson", "Alberta", "T7L1C8", "(588)469-1234", "jr@sample.com"
 'Invalid Input - customer without last name
 AddCustomer "4567870", "Julia", "", "1100 Sunset blvd", "Edson", "Alberta", "T7L1C8", "(588)469-1234", "jr@sample.com"
+'To test new ideas
 
