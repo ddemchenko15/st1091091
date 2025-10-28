@@ -1,0 +1,13 @@
+'Valid Input
+AddCustomer "4567890", "Julia", "Roberts", "1100 Sunset blvd", "Edson", "Alberta", "T7L1C8", "(588)469-1234", "jr@sample.com"
+'Valid Input
+AddCustomer "4563390", "Robert", "Smith", "12300 york blvd", "Calgray", "Alberta", "T7L1C8", "(588)469-1234", "jr@sample.com"
+'Valid Input
+AddCustomer "4567890", "John", "Kovalenko", "15500 bridge blvd", "Lloydminster", "Alberta", "T7L1C8", "(588)469-1234", "jr@sample.com"
+'Invalid Input - customer without account #
+AddCustomer "", "Julia", "Roberts", "1100 Sunset blvd", "Edson", "Alberta", "T7L1C8", "(588)469-1234", "jr@sample.com"
+'Invalid Input - customer without first name
+AddCustomer "4567880", "", "Roberts", "1100 Sunset blvd", "Edson", "Alberta", "T7L1C8", "(588)469-1234", "jr@sample.com"
+'Invalid Input - customer without last name
+AddCustomer "4567870", "Julia", "", "1100 Sunset blvd", "Edson", "Alberta", "T7L1C8", "(588)469-1234", "jr@sample.com"
+
