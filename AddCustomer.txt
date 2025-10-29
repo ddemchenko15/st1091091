@@ -5,8 +5,6 @@ AddCustomer "1234567", "Martha", "Stewart", "2200 Ocean dr", "Calmar", "Alberta"
 'Valid Input
 AddCustomer "7890123", "Daniel", "Andrews", "3300 River ave", "Devon", "Alberta", "T7L1C8", "(588)469-5643", "da@client.ca"
 'Valid Input
-AddCustomer "9876543", "George", "Holland", "5500 Pine street", "Bonny", "Alberta", "T7L1C8", "(588)469-3359", "gh@client.ca"
-'Valid Input
 AddCustomer "6543210", "Sophia", "Turner", "4400 Maple road", "Tofield", "Alberta", "T7L1C8", "(588)469-7782", "st@client.ca"
 'Valid Input
 AddCustomer "4563390", "Robert", "Smith", "12300 york blvd", "Calgray", "Alberta", "T7L1C8", "(588)469-1234", "jr@sample.com"
